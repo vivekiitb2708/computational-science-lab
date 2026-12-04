@@ -1,5 +1,7 @@
 # Computational Science Lab
 
+[![Python Tests](https://github.com/vivekiitb2708/computational-science-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/vivekiitb2708/computational-science-lab/actions/workflows/tests.yml)
+
 A Python reaction-kinetics toolkit comparing Euler and fourth-order Runge–Kutta (RK4) numerical integration against an analytical solution. Includes concentration profiles, numerical error measurements, CSV exports, and an SVG plot.
 
 ## Quick start (Windows)
@@ -69,3 +71,8 @@ These results compare accuracy for this model and parameter set, not general per
 - Extreme magnitudes can exceed floating-point range; use physically reasonable scales.
 - Running again in the same output folder overwrites reports.
 - No fitting to experimental data, parameter extraction, or uncertainty estimates.
+
+
+## Continuous integration
+
+GitHub Actions is configured to run the unit tests on Windows and Ubuntu using Python 3.12. See the status badge above for the latest run. Synthetic data and tests do not establish production performance.
