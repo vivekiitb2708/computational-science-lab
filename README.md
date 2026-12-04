@@ -1,5 +1,7 @@
 # Computational Science Lab
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_Kinetix-5965B0?style=for-the-badge)](https://vivekiitb2708.github.io/computational-science-lab/web/)
+
 [![Python Tests](https://github.com/vivekiitb2708/computational-science-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/vivekiitb2708/computational-science-lab/actions/workflows/tests.yml)
 
 A Python reaction-kinetics toolkit comparing Euler and fourth-order Runge–Kutta (RK4) numerical integration against an analytical solution. Includes concentration profiles, numerical error measurements, CSV exports, and an SVG plot.
@@ -76,3 +78,13 @@ These results compare accuracy for this model and parameter set, not general per
 ## Continuous integration
 
 GitHub Actions is configured to run the unit tests on Windows and Ubuntu using Python 3.12. See the status badge above for the latest run. Synthetic data and tests do not establish production performance.
+
+## Kinetix — interactive browser studio
+
+Interactive first-order kinetics simulation: Euler, RK4 and exact curves, playback, custom inputs, error analysis, step refinement and CSV export. Browser inputs bounded to 2,000 steps; Python is authoritative.
+
+The responsive website includes animated graphics, charts or evaluation bars, hover transitions and reduced-motion support. It is an AI-assisted educational implementation; no backend or API keys are required.
+
+From the repository root, run `python -m http.server 8001 --bind 127.0.0.1` and open [http://127.0.0.1:8001/web/](http://127.0.0.1:8001/web/). Enable GitHub Pages from main / (root) in Settings → Pages to publish the live demo.
+
+Run `node web/test.js` with Node.js 22 and Python installed. CI checks the original Python tests and the browser logic on Windows and Ubuntu. This is logic-level verification, not full browser interaction testing.
